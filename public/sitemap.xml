@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://YOUR_DOMAIN.com/</loc><priority>1.0</priority></url>
+  <url><loc>https://YOUR_DOMAIN.com/work</loc><priority>0.9</priority></url>
+  <url><loc>https://YOUR_DOMAIN.com/services</loc><priority>0.8</priority></url>
+  <url><loc>https://YOUR_DOMAIN.com/about</loc><priority>0.7</priority></url>
+  <url><loc>https://YOUR_DOMAIN.com/contact</loc><priority>0.8</priority></url>
+  <url><loc>https://YOUR_DOMAIN.com/work/entraguard</loc><priority>0.7</priority></url>
+  <url><loc>https://YOUR_DOMAIN.com/work/retail-pos</loc><priority>0.7</priority></url>
+  <url><loc>https://YOUR_DOMAIN.com/work/rental-platform</loc><priority>0.7</priority></url>
+  <url><loc>https://YOUR_DOMAIN.com/work/clinic-dashboard</loc><priority>0.7</priority></url>
+  <url><loc>https://YOUR_DOMAIN.com/work/inventory-tracker</loc><priority>0.7</priority></url>
+</urlset>
